@@ -1,0 +1,24 @@
+PRACTICAL 21
+Subject : Structured Programming Concepts (26CSE0105)
+Student : Nirwan Singla
+
+AIM
+Experiment with auto, static, register, and extern variables.
+
+CONCEPTS USED
+Storage Classes: Define the scope, lifetime, and storage characteristics of variables in C.
+auto: The default storage class for local variables. Its value is not retained between function calls.
+static: Retains its value between function calls throughout the execution of the program.
+register: Suggests storing a variable in a CPU register for faster access. The compiler may ignore this request.
+extern: Declares a global variable that is defined elsewhere in the program.
+Scope: Determines where a variable can be accessed.
+Lifetime: Determines how long a variable exists during program execution.
+
+FILES IN THIS FOLDER
+  Practical_21.c
+
+HOW TO COMPILE AND RUN (GCC)
+  gcc Practical_21.c -o Practical_21 -lm && ./Practical_21
+
+OUTPUT SCREENSHOT
+  See Experiment No. 21 in the PDF practical file in the root folder.

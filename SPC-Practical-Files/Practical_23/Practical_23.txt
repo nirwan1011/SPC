@@ -1,0 +1,25 @@
+PRACTICAL 23
+Subject : Structured Programming Concepts (26CSE0105)
+Student : Nirwan Singla
+
+AIM
+Practice while an array of integers is given, find all duplicates in the array.
+
+CONCEPTS USED
+Array: A collection of elements of the same data type stored in consecutive memory locations.
+One-Dimensional Array: Used to store multiple integer values in a single list.
+Nested Loops: Used to compare each array element with the remaining elements.
+for Loop: Used to traverse the array elements.
+if Statement: Used to check whether two elements are equal.
+Duplicate Elements: Elements that appear more than once in an array.
+Flag Variable: Used to identify whether a duplicate element has been found.
+printf(): Used to display duplicate elements on the screen.
+
+FILES IN THIS FOLDER
+  Practical_23.c
+
+HOW TO COMPILE AND RUN (GCC)
+  gcc Practical_23.c -o Practical_23 -lm && ./Practical_23
+
+OUTPUT SCREENSHOT
+  See Experiment No. 23 in the PDF practical file in the root folder.

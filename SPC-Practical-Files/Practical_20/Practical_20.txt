@@ -1,0 +1,29 @@
+PRACTICAL 20
+Subject : Structured Programming Concepts (26CSE0105)
+Student : Nirwan Singla
+
+AIM
+Write user-defined functions for (a) calculating factorial, (b) checking prime number, and (c) swapping two numbers.
+
+CONCEPTS USED
+User-Defined Function: A function created by the programmer to perform a specific task.
+Function Declaration: Specifies the function name, return type, and parameters.
+Function Calling: Executes a function whenever it is called.
+Function Definition: Contains the actual statements to perform the required task.
+Factorial: The product of all positive integers from 1 to a given number. For example, 5! = 5 × 4 × 3 × 2 × 1 = 120.
+Prime Number: A number greater than 1 that is divisible only by 1 and itself.
+Pointers: Variables that store the memory addresses of other variables.
+Call by Address: Passes the address of variables to a function so that their original values can be modified.
+
+FILES IN THIS FOLDER
+  Practical_20_A.c
+  Practical_20_B.c
+  Practical_20_C.c
+
+HOW TO COMPILE AND RUN (GCC)
+  gcc Practical_20_A.c -o Practical_20_A -lm && ./Practical_20_A
+  gcc Practical_20_B.c -o Practical_20_B -lm && ./Practical_20_B
+  gcc Practical_20_C.c -o Practical_20_C -lm && ./Practical_20_C
+
+OUTPUT SCREENSHOT
+  See Experiment No. 20 in the PDF practical file in the root folder.

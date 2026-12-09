@@ -1,0 +1,38 @@
+PRACTICAL 16
+Subject : Structured Programming Concepts (26CSE0105)
+Student : Nirwan Singla
+
+AIM
+Write a program to print the following patterns:
+a)                                                                                       
+*
+** 
+***
+****
+*****  
+****** 
+(b)
+     *
+    **
+   ***
+  ****
+ *****
+******
+
+CONCEPTS USED
+Nested Loops: A loop inside another loop is used to print patterns.
+for Loop: Used to repeat statements for a specified number of iterations.
+Outer Loop: Controls the number of rows in the pattern.
+Inner Loop: Controls the number of stars and spaces printed in each row.
+printf() Function: Used to print stars and spaces on the screen.
+Newline Character (\n): Moves the cursor to the next line after each row.
+Loop Initialization and Increment: Used to control the execution of loops.
+
+FILES IN THIS FOLDER
+  Practical_16.c
+
+HOW TO COMPILE AND RUN (GCC)
+  gcc Practical_16.c -o Practical_16 -lm && ./Practical_16
+
+OUTPUT SCREENSHOT
+  See Experiment No. 16 in the PDF practical file in the root folder.

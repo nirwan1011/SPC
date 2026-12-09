@@ -1,0 +1,27 @@
+PRACTICAL 15
+Subject : Structured Programming Concepts (26CSE0105)
+Student : Nirwan Singla
+
+AIM
+Write the following programs using switch case statement:
+(i) To check that an input alphabet is vowel or consonant.
+(ii) To check whether a number is positive, negative or zero.
+
+CONCEPTS USED
+switch-case Statement: Used to execute a particular block of code based on the value of an expression.
+case Keyword: Defines different possible cases in a switch statement.
+break Statement: Terminates the switch block after executing a matching case.
+default Keyword: Executes when none of the specified cases match.
+Character Data Type: Used to store an alphabet.
+Relational Operators: Used to compare a number with zero.
+if-else Statement: Used to validate whether the entered character is an alphabet.
+scanf() and printf(): Used to accept input and display results.
+
+FILES IN THIS FOLDER
+  Practical_15.c
+
+HOW TO COMPILE AND RUN (GCC)
+  gcc Practical_15.c -o Practical_15 -lm && ./Practical_15
+
+OUTPUT SCREENSHOT
+  See Experiment No. 15 in the PDF practical file in the root folder.

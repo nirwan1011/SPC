@@ -1,0 +1,28 @@
+PRACTICAL 18
+Subject : Structured Programming Concepts (26CSE0105)
+Student : Nirwan Singla
+
+AIM
+Write programs for: (a) printing first 10 Fibonacci numbers, (b) sum of even numbers till N, (c) use break/continue/goto in a loop.
+
+CONCEPTS USED
+Fibonacci Series: A sequence in which each term is the sum of the previous two terms.
+for Loop: Used to execute a block of statements repeatedly.
+Even Numbers: Numbers divisible by 2 with remainder 0.
+break Statement: Terminates the loop immediately.
+continue Statement: Skips the current iteration and moves to the next iteration.
+goto Statement: Transfers program control to a labelled statement.
+printf(): Used to display output on the screen.
+
+FILES IN THIS FOLDER
+  Practical_18_A.c
+  Practical_18_B.c
+  Practical_18_C.c
+
+HOW TO COMPILE AND RUN (GCC)
+  gcc Practical_18_A.c -o Practical_18_A -lm && ./Practical_18_A
+  gcc Practical_18_B.c -o Practical_18_B -lm && ./Practical_18_B
+  gcc Practical_18_C.c -o Practical_18_C -lm && ./Practical_18_C
+
+OUTPUT SCREENSHOT
+  See Experiment No. 18 in the PDF practical file in the root folder.

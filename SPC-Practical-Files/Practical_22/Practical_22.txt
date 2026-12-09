@@ -1,0 +1,25 @@
+PRACTICAL 22
+Subject : Structured Programming Concepts (26CSE0105)
+Student : Nirwan Singla
+
+AIM
+Create a program to store marks of students in an array, calculate total, average, and find highest/lowest marks. Also implement a 2D array for matrix addition.
+
+CONCEPTS USED
+Array: A collection of elements of the same data type stored in consecutive memory locations.
+One-Dimensional Array: Used to store student marks in a single list.
+Two-Dimensional Array: Used to store data in rows and columns, like a matrix.
+Array Index: Specifies the position of an element in an array. Indexing starts from 0.
+for Loop: Used to access and process array elements.
+Total and Average: Total is the sum of all marks, and average is the total divided by the number of students.
+Highest and Lowest: Found by comparing the elements of the array.
+Matrix Addition: Addition of corresponding elements of two matrices of the same dimensions.
+
+FILES IN THIS FOLDER
+  Practical_22.c
+
+HOW TO COMPILE AND RUN (GCC)
+  gcc Practical_22.c -o Practical_22 -lm && ./Practical_22
+
+OUTPUT SCREENSHOT
+  See Experiment No. 22 in the PDF practical file in the root folder.

@@ -1,0 +1,25 @@
+PRACTICAL 28
+Subject : Structured Programming Concepts (26CSE0105)
+Student : Nirwan Singla
+
+AIM
+Create a program to add two complex numbers using the concept of structures in C.
+
+CONCEPTS USED
+Structure: A user-defined data type used to group different types of variables under one name.
+struct Keyword: Used to declare a structure in C.
+Complex Number: A number represented in the form a + bi, where a is the real part and b is the imaginary part.
+Structure Members: Variables declared inside a structure to store real and imaginary parts.
+Dot (.) Operator: Used to access individual members of a structure.
+Addition of Complex Numbers: Real parts and imaginary parts are added separately.
+Structure Variables: Used to store individual complex numbers and their sum.
+printf() and scanf(): Used to display and accept complex number values.
+
+FILES IN THIS FOLDER
+  Practical_28.c
+
+HOW TO COMPILE AND RUN (GCC)
+  gcc Practical_28.c -o Practical_28 -lm && ./Practical_28
+
+OUTPUT SCREENSHOT
+  See Experiment No. 28 in the PDF practical file in the root folder.

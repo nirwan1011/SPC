@@ -1,0 +1,25 @@
+PRACTICAL 27
+Subject : Structured Programming Concepts (26CSE0105)
+Student : Nirwan Singla
+
+AIM
+Create a program to add two distances in inch & feet using the concept of structures.
+
+CONCEPTS USED
+Structure: A user-defined data type used to group different types of variables under one name.
+struct Keyword: Used to declare a structure in C.
+Structure Members: Variables declared inside a structure, such as feet and inches.
+Dot (.) Operator: Used to access individual members of a structure.
+Structure Variables: Variables created using a structure to store distance values.
+Addition: Used to add the feet and inches of two distances.
+Carry: When inches reach 12 or more, they are converted into feet because 1 foot = 12 inches.
+printf() and scanf(): Used to display and accept distance values.
+
+FILES IN THIS FOLDER
+  Practical_27.c
+
+HOW TO COMPILE AND RUN (GCC)
+  gcc Practical_27.c -o Practical_27 -lm && ./Practical_27
+
+OUTPUT SCREENSHOT
+  See Experiment No. 27 in the PDF practical file in the root folder.

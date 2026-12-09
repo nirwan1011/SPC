@@ -1,0 +1,25 @@
+PRACTICAL 12
+Subject : Structured Programming Concepts (26CSE0105)
+Student  : Nirwan Singla
+
+AIM
+Create a program to check a number is Armstrong or not using for loop.
+
+CONCEPTS USED
+Armstrong Number: A number is an Armstrong number if the sum of its digits, each raised to the power of the total number of digits, is equal to the original number.
+for Loop: Used to repeat statements for a specified number of iterations.
+Modulo Operator (%): Used to extract the last digit of a number.
+Integer Division (/): Used to remove the last digit of a number.
+Temporary Variable: Used to preserve the original number while extracting digits.
+Nested for Loop: Used to calculate the power of each digit.
+if-else Statement: Used to check whether the number is an Armstrong number.
+printf() and scanf(): Used to accept input and display the result.
+
+FILES IN THIS FOLDER
+  Practical_12.c
+
+HOW TO COMPILE AND RUN (GCC)
+  gcc Practical_12.c -o Practical_12 -lm && ./Practical_12
+
+OUTPUT SCREENSHOT
+  See Experiment No. 12 in the PDF practical file in the root folder.

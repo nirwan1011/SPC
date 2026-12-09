@@ -1,0 +1,25 @@
+PRACTICAL 3
+Subject : Structured Programming Concepts (26CSE0105)
+Student : Nirwan Singla
+
+AIM
+Write a program using macros and preprocessor directives. Use #define to create constants and include stdio.h. Demonstrate the effect of comments in your code.
+
+CONCEPTS USED
+Preprocessor Directives (#)
+Header File (stdio.h)
+Macro Definition (#define)
+Symbolic Constants
+Single-line Comments (//)
+Multi-line Comments (/* */)
+Output Function (printf())
+Input Function (scanf())
+
+FILES IN THIS FOLDER
+  Practical_3.c
+
+HOW TO COMPILE AND RUN (GCC)
+  gcc Practical_3.c -o Practical_3 -lm && ./Practical_3
+
+OUTPUT SCREENSHOT
+  See Experiment No. 3 in the PDF practical file in the root folder.

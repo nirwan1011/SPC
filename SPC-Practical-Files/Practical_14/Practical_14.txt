@@ -1,0 +1,25 @@
+PRACTICAL 14
+Subject : Structured Programming Concepts (26CSE0105)
+Student : Nirwan Singla
+
+AIM
+Implement a program to generate the Fibonacci series.
+
+CONCEPTS USED
+Fibonacci Series: A sequence in which each term is the sum of the previous two terms (0, 1, 1, 2, 3, 5, 8, ...).
+Variable Declaration: Used to store the number of terms and Fibonacci values.
+Initialization: The first two terms are initialized as 0 and 1.
+for Loop: Used to generate the required number of terms.
+Addition Operator (+): Used to calculate the next term by adding the previous two terms.
+Assignment Operator (=): Used to update the values of the previous terms.
+scanf() Function: Used to accept the number of terms from the user.
+printf() Function: Used to display the Fibonacci series.
+
+FILES IN THIS FOLDER
+  Practical_14.c
+
+HOW TO COMPILE AND RUN (GCC)
+  gcc Practical_14.c -o Practical_14 -lm && ./Practical_14
+
+OUTPUT SCREENSHOT
+  See Experiment No. 14 in the PDF practical file in the root folder.

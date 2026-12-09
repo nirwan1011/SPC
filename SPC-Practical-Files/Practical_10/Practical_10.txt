@@ -1,0 +1,25 @@
+PRACTICAL 10
+Subject : Structured Programming Concepts (26CSE0105)
+Student : Nirwan Singla
+
+AIM
+Create a program that calculates grades based on marks using if-else and else-if ladder. Implement a switch-case for displaying grade remarks.
+
+CONCEPTS USED
+Conditional Statements: Used to execute statements based on conditions.
+if-else Statement: Used to check whether a condition is true or false.
+else-if Ladder: Used to check multiple conditions one by one.
+Switch-case Statement: Used to execute a particular block based on the value of a variable.
+Relational Operators: Used to compare marks with grade boundaries.
+Character Data Type: Used to store the grade (A, B, C, D or F).
+scanf() Function: Used to accept marks from the user.
+printf() Function: Used to display the grade and remarks.
+
+FILES IN THIS FOLDER
+  Practical_10.c
+
+HOW TO COMPILE AND RUN (GCC)
+  gcc Practical_10.c -o Practical_10 -lm && ./Practical_10
+
+OUTPUT SCREENSHOT
+  See Experiment No. 10 in the PDF practical file in the root folder.

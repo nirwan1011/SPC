@@ -1,0 +1,24 @@
+PRACTICAL 2
+Subject : Structured Programming Concepts (26CSE0105)
+Student : Nirwan Singla
+
+AIM
+Write a simple C program to print "Hello, C!" on the screen. Include comments, experiment with main() function and basic syntax. Compile and run the program.
+
+CONCEPTS USED
+Header File (stdio.h)
+Main Function (main())
+Single-line Comments (//)
+Multi-line Comments (/* */)
+Output Function (printf())
+Basic C Programming Syntax
+Compilation and Execution of C Program
+
+FILES IN THIS FOLDER
+  Practical_2.c
+
+HOW TO COMPILE AND RUN (GCC)
+  gcc Practical_2.c -o Practical_2 -lm && ./Practical_2
+
+OUTPUT SCREENSHOT
+  See Experiment No. 2 in the PDF practical file in the root folder.

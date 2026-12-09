@@ -1,0 +1,25 @@
+PRACTICAL 8
+Subject : Structured Programming Concepts (26CSE0105)
+Student : Nirwan Singla
+
+AIM
+To write a C program using the ternary operator to find the maximum of three numbers and perform type casting between int, float, and char data types.
+
+CONCEPTS USED
+Ternary Operator (?:).
+Conditional Expressions.
+Finding Maximum of Three Numbers.
+Type Casting in C.
+Implicit Type Conversion.
+Explicit Type Conversion.
+Conversion between int, float, and char data types.
+printf() Function for displaying output.
+
+FILES IN THIS FOLDER
+  Practical_8.c
+
+HOW TO COMPILE AND RUN (GCC)
+  gcc Practical_8.c -o Practical_8 -lm && ./Practical_8
+
+OUTPUT SCREENSHOT
+  See Experiment No. 8 in the PDF practical file in the root folder.

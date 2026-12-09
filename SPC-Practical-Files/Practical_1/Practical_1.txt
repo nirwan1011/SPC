@@ -1,0 +1,25 @@
+PRACTICAL 1
+Subject : Structured Programming Concepts (26CSE0105)
+Student : Nirwan Singla
+
+AIM
+Install C compiler (GCC/Code:Blocks), set up IDE, compile and run the first “Hello, World!” program. Understand program structure, preprocessors, and compilation flow.
+
+CONCEPTS USED
+C Compiler (GCC): A compiler is used to convert C source code into machine code so that the computer can execute it.
+Integrated Development Environment (IDE): An IDE such as Visual Studio Code or Code::Blocks provides an environment to write, edit, compile, and run C programs.
+Source Code: The instructions written by the programmer in the C programming language.
+Header File (stdio.h): A standard input-output header file that provides functions such as printf().
+main() Function: The main function is the starting point of execution of a C program.
+printf() Function: Used to display messages and output on the screen.
+Compilation: The process of converting source code into an executable program using a compiler.
+Execution: The process of running the compiled program to obtain the desired output.
+
+FILES IN THIS FOLDER
+  Practical_1.c
+
+HOW TO COMPILE AND RUN (GCC)
+  gcc Practical_1.c -o Practical_1 -lm && ./Practical_1
+
+OUTPUT SCREENSHOT
+  See Experiment No. 1 in the PDF practical file in the root folder.

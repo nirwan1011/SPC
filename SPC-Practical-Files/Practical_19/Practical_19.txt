@@ -1,0 +1,24 @@
+PRACTICAL 19
+Subject : Structured Programming Concepts (26CSE0105)
+Student : Nirwan Singla
+
+AIM
+Write program to Display Prime Numbers Between Intervals Using Function.
+
+CONCEPTS USED
+User-Defined Function: A function created by the programmer to perform a specific task.
+Function Declaration: Specifies the function name, return type, and parameters before it is used.
+Function Calling: Transfers control to the function to execute its statements.
+Function Definition: Contains the actual code of the function.
+Prime Number: A number greater than 1 that is divisible only by 1 and itself.
+for Loop: Used to check divisibility and display prime numbers within the given interval.
+if-else Statement: Used to check whether a number is prime or not.
+
+FILES IN THIS FOLDER
+  Practical_19.c
+
+HOW TO COMPILE AND RUN (GCC)
+  gcc Practical_19.c -o Practical_19 -lm && ./Practical_19
+
+OUTPUT SCREENSHOT
+  See Experiment No. 19 in the PDF practical file in the root folder.

@@ -1,0 +1,31 @@
+PRACTICAL 9
+Subject : Structured Programming Concepts (26CSE0105)
+Student : Nirwan Singla
+
+AIM
+Write a program to evaluate each of the following equations.
+(V = u + at)
+Equations implemented in the program:
+  V = u + a*t
+  S = u*t + (1/2)*a*t^2
+  T = 2a + sqrt(b) + 9c
+  H = sqrt(b^2 + p^2)
+
+CONCEPTS USED
+Variable Declaration and Initialization.
+Arithmetic Operators (+, -, *, /).
+Mathematical Expressions in C.
+Use of the math.h Header File.
+sqrt() Function to calculate Square Root.
+printf() Function to display results.
+scanf() Function to accept user input.
+Use of Float Data Type for Decimal Values.
+
+FILES IN THIS FOLDER
+  Practical_9.c
+
+HOW TO COMPILE AND RUN (GCC)
+  gcc Practical_9.c -o Practical_9 -lm && ./Practical_9
+
+OUTPUT SCREENSHOT
+  See Experiment No. 9 in the PDF practical file in the root folder.

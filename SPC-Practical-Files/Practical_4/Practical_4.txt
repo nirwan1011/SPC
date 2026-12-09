@@ -1,0 +1,23 @@
+PRACTICAL 4
+Subject : Structured Programming Concepts (26CSE0105)
+Student : Nirwan Singla
+
+AIM
+Write a C program to take user input of name, age, and marks in three subjects. Print the details in a formatted way.
+
+CONCEPTS USED
+stdio.h header file
+Variables and data types (char, int, float)
+printf() function for displaying output
+scanf() function for taking user input
+Format specifiers (%s, %d, %f)
+Formatted output using printf()
+
+FILES IN THIS FOLDER
+  Practical_4.c
+
+HOW TO COMPILE AND RUN (GCC)
+  gcc Practical_4.c -o Practical_4 -lm && ./Practical_4
+
+OUTPUT SCREENSHOT
+  See Experiment No. 4 in the PDF practical file in the root folder.

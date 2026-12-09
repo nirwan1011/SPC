@@ -1,0 +1,25 @@
+PRACTICAL 29
+Subject : Structured Programming Concepts (26CSE0105)
+Student : Nirwan Singla
+
+AIM
+Implement in C to store the information of five employees using both concepts i.e. array of structure and array within structure.
+
+CONCEPTS USED
+Structure: A user-defined data type that groups different types of variables under one name.
+struct Keyword: Used to declare a structure in C.
+Array of Structures: Used to store information of multiple employees using a single array.
+Array within Structure: An array declared as a member inside a structure.
+Structure Members: Variables declared inside a structure, such as employee ID, name, and salary.
+Dot (.) Operator: Used to access individual members of a structure.
+Nested Loops: Used to access and process array elements when required.
+printf() and scanf(): Used to display and accept employee information.
+
+FILES IN THIS FOLDER
+  Practical_29.c
+
+HOW TO COMPILE AND RUN (GCC)
+  gcc Practical_29.c -o Practical_29 -lm && ./Practical_29
+
+OUTPUT SCREENSHOT
+  See Experiment No. 29 in the PDF practical file in the root folder.

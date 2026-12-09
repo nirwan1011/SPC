@@ -1,0 +1,24 @@
+PRACTICAL 25
+Subject : Structured Programming Concepts (26CSE0105)
+Student : Nirwan Singla
+
+AIM
+Create a program to find the transpose of a matrix.
+
+CONCEPTS USED
+Multi-Dimensional Array: An array that stores elements in multiple dimensions, such as rows and columns.
+Two-Dimensional Array: Used to represent matrices in C.
+Nested Loops: Used to access and process matrix elements.
+Matrix Multiplication: The multiplication of two matrices by multiplying rows of the first matrix with columns of the second matrix.
+Matrix Compatibility: The number of columns in the first matrix must be equal to the number of rows in the second matrix.
+for Loop: Used to traverse rows and columns of matrices.
+printf() and scanf(): Used to display and accept matrix elements.
+
+FILES IN THIS FOLDER
+  Practical_25.c
+
+HOW TO COMPILE AND RUN (GCC)
+  gcc Practical_25.c -o Practical_25 -lm && ./Practical_25
+
+OUTPUT SCREENSHOT
+  See Experiment No. 25 in the PDF practical file in the root folder.

@@ -1,0 +1,26 @@
+PRACTICAL 30
+Subject : Structured Programming Concepts (26CSE0105)
+Student : Nirwan Singla
+
+AIM
+Write a menu driven program to show the use of in-built string functions like strlen, strcat, strcpy, strcmp, strrev etc.
+
+CONCEPTS USED
+String: A sequence of characters terminated by a null character (\0).
+string.h Header File: Used to access predefined string-handling functions in C.
+strlen(): Returns the length of a string, excluding the null character.
+strcat(): Joins two strings together.
+strcpy(): Copies one string into another string.
+strcmp(): Compares two strings and returns 0 if they are equal.
+String Reversal: Reverses the order of characters in a string.
+Switch-Case: Used to perform different string operations based on the user's choice.
+do-while Loop: Repeats the menu until the user chooses to exit.
+
+FILES IN THIS FOLDER
+  Practical_30.c
+
+HOW TO COMPILE AND RUN (GCC)
+  gcc Practical_30.c -o Practical_30 -lm && ./Practical_30
+
+OUTPUT SCREENSHOT
+  See Experiment No. 30 in the PDF practical file in the root folder.
